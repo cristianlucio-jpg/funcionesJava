@@ -20,9 +20,9 @@ Forma parte de un portafolio académico y profesional orientado a la práctica d
 
 | Ejercicio             | Clase                     | Descripción |
 |-----------------------|---------------------------|-------------|
-| **calcularFactorial** | `calcularFactorial.java`  | Obtiene el factorial de un número usando una función auxiliar. |
-| **calcularPotencia**  | `calcularPotencia.java`   | Calcula la potencia de un número con base y exponente mediante funciones. |
-| **calcularPromedio**  | `calcularPromedio.java`   | Calcula el promedio de un conjunto de valores ingresados por el usuario. |
+| **Factorial** | `factorial.java`  | Obtiene el factorial de un número usando una función auxiliar. |
+| **Potencia**  | `potencia.java`   | Calcula la potencia de un número con base y exponente mediante funciones. |
+| **Promedio**  | `promedio.java`   | Calcula el promedio de un conjunto de valores ingresados por el usuario. |
 
 ---
 
@@ -35,13 +35,20 @@ Forma parte de un portafolio académico y profesional orientado a la práctica d
 
 ---
 
+## Tecnologías usadas
+- Java
+- JDK (Java Development Kit)
+- NetBeans IDE
+
 ## Estructura del proyecto
 ```text
 funcionesJava/
 ├── src/
-│   ├── ejercicio01CalcularFactorial/calcularFactorial.java
-│   ├── ejercicio02CalcularPotencia/calcularPotencia.java
-│   └── ejercicio03CalcularPotencia/calcularPromedio.java
+│   ├── ejercicio01Factorial/factorial.java
+│   ├── ejercicio02Potencia/potencia.java
+│   └── ejercicio03Potencia/promedio.java
+├── .gitignore
+├── LICENSE
 └── README.md
 
 Autor

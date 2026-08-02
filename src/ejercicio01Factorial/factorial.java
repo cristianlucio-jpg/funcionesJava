@@ -17,7 +17,7 @@ import java.util.Scanner;
  * 
  * @author Cristian Alexis Lucio Narváez
  */
-public class calcularFactorial {
+public class factorial {
 
     /**
      * Método principal que ejecuta el programa.
@@ -30,7 +30,7 @@ public class calcularFactorial {
     public static void main(String[] args) {
         Scanner teclado = new Scanner(System.in);
 
-        System.out.print("Ingrese un número: ");
+        System.out.print("Ingrese un número entero positivo: ");
         int numeroIngresado = teclado.nextInt();
 
         // Se inicializa el acumulador en 1

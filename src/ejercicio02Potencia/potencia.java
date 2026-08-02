@@ -3,7 +3,7 @@ package ejercicio02;
 import java.util.Scanner;
 
 /**
- * Clase calcularPotencia.
+ * Clase potencia.
  * 
  * Objetivo: Calcular la potencia de un número.
  * 
@@ -17,7 +17,7 @@ import java.util.Scanner;
  * 
  * @author Cristian Alexis Lucio Narváez
  */
-public class calcularPotencia {
+public class potencia {
 
     /**
      * Método principal que ejecuta el programa.
@@ -30,10 +30,10 @@ public class calcularPotencia {
     public static void main(String[] args) {
         Scanner teclado = new Scanner(System.in);
 
-        System.out.print("Ingrese la base: ");
+        System.out.print("Ingrese el numero entero como base: ");
         int base = teclado.nextInt();
 
-        System.out.print("Ingrese el exponente: ");
+        System.out.print("Ingrese el numero entero como exponente: ");
         int exponente = teclado.nextInt();
 
         // Se inicializa el acumulador en 1

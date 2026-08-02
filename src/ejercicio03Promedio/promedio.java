@@ -3,7 +3,7 @@ package ejercicio03;
 import java.util.Scanner;
 
 /**
- * Clase calcularPromedio.
+ * Clase promedio.
  * 
  * Objetivo: Calcular el promedio de un conjunto de números.
  * 
@@ -17,7 +17,7 @@ import java.util.Scanner;
  * 
  * @author Cristian Alexis Lucio Narváez
  */
-public class calcularPromedio {
+public class promedio {
 
     /**
      * Método principal que ejecuta el programa.
@@ -32,20 +32,20 @@ public class calcularPromedio {
         Scanner teclado = new Scanner(System.in);
 
         System.out.print("Ingrese la cantidad de números: ");
-        int cantidadNumeros = teclado.nextInt();
+        int cantidadNumero = teclado.nextInt();
 
-        int[] numeros = new int[cantidadNumeros];
+        int[] numeros = new int[cantidadNumero];
         int suma = 0;
 
         // Se leen los números y se acumulan en suma
-        for (int i = 0; i < cantidadNumeros; i++) {
+        for (int i = 0; i < cantidadNumero; i++) {
             System.out.print("Ingrese número " + (i + 1) + ": ");
             numeros[i] = teclado.nextInt();
             suma += numeros[i];
         }
 
         // Se calcula el promedio final
-        double promedio = (double) suma / cantidadNumeros;
+        double promedio = (double) suma / cantidadNumero;
 
         // Se muestra el resultado
         System.out.println("El promedio es: " + promedio);
