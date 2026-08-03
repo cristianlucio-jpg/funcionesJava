@@ -32,7 +32,7 @@ public class promedio {
         Scanner teclado = new Scanner(System.in);
 
         System.out.println("Indique la cantidad de numeros ");
-        System.out.println("decimales(.) y/o enteros positivos ");
+        System.out.println("decimales(,) y/o enteros positivos ");
             int cantidadNumero = teclado.nextInt();
 
         double[] numeros = new double[cantidadNumero];
