@@ -32,15 +32,15 @@ public class promedio {
         Scanner teclado = new Scanner(System.in);
 
         System.out.print("Ingrese la cantidad de números: ");
-        int cantidadNumero = teclado.nextInt();
+        double cantidadNumero = teclado.nextDouble();
 
-        int[] numeros = new int[cantidadNumero];
-        int suma = 0;
+        double[] numeros = new double[cantidadNumero];
+        double suma = 0.0;
 
         // Se leen los números y se acumulan en suma
         for (int i = 0; i < cantidadNumero; i++) {
             System.out.print("Ingrese número " + (i + 1) + ": ");
-            numeros[i] = teclado.nextInt();
+            numeros[i] = teclado.nextDouble();
             suma += numeros[i];
         }
 
