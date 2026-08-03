@@ -31,8 +31,9 @@ public class promedio {
     public static void main(String[] args) {
         Scanner teclado = new Scanner(System.in);
 
-        System.out.print("Ingrese la cantidad de números: ");
-        double cantidadNumero = teclado.nextDouble();
+        System.out.println("Indique la cantidad de numeros ");
+        System.out.println("decimales(.) y/o enteros positivos ");
+            int cantidadNumero = teclado.nextInt();
 
         double[] numeros = new double[cantidadNumero];
         double suma = 0.0;
@@ -48,7 +49,7 @@ public class promedio {
         double promedio = (double) suma / cantidadNumero;
 
         // Se muestra el resultado
-        System.out.println("El promedio es: " + promedio);
+       System.out.printf("El promedio es: %.2f%n", promedio);
 
         teclado.close(); // Buen hábito: cerrar el recurso Scanner
     }
