@@ -34,11 +34,11 @@ public class factorial {
         int numeroIngresado = teclado.nextInt();
 
         // Se inicializa el acumulador en 1
-        long factorial = 1;
+        long resultadoFactorial = 1;
 
         // Se multiplica desde 1 hasta el número ingresado
-        for (int i = 1; i <= numeroIngresado; i++) {
-            factorial *= i;
+        for (int multiplicador = 1; multiplicador <= numeroIngresado; multiplicador++) {
+            resultadoFactorial *= multiplicador;
         }
 
         // Se muestra el resultado final
