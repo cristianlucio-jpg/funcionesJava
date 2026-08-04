@@ -37,15 +37,15 @@ public class potencia {
         int exponente = teclado.nextInt();
 
         // Se inicializa el acumulador en 1
-        long potencia = 1;
+        long resultadoPotencia = 1;
 
         // Se multiplica la base tantas veces como indique el exponente
-        for (int i = 1; i <= exponente; i++) {
-            potencia *= base;
+        for (int iteracion = 1; iteracion <= exponente; iteracion++) {
+            resultadoPotencia *= base;
         }
 
         // Se muestra el resultado final
-        System.out.println(base + "^" + exponente + " = " + potencia);
+        System.out.println(base + "^" + exponente + " = " + resultadoPotencia);
 
         teclado.close(); // Buen hábito: cerrar el recurso Scanner
     }
