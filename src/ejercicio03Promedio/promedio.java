@@ -39,10 +39,10 @@ public class promedio {
         double suma = 0.0;
 
         // Se leen los números y se acumulan en suma
-        for (int i = 0; i < cantidadNumero; i++) {
-            System.out.print("Ingrese número " + (i + 1) + ": ");
-            numeros[i] = teclado.nextDouble();
-            suma += numeros[i];
+        for (int indiceNumero = 0; indiceNumero < cantidadNumero; indiceNumero++) {
+            System.out.print("Ingrese número " + (indiceNumero + 1) + ": ");
+            numeros[indiceNumero] = teclado.nextDouble();
+            suma += numeros[indiceNumero];
         }
 
         // Se calcula el promedio final
